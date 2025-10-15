@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exam Cell Invigilation System</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🏫 Exam Cell Invigilation System</h1>
+  </header>
+
+  <button class="toggle-theme" onclick="toggleTheme()">🌗 Toggle Theme</button>
+
+  <main>
+    <!-- ROOM MANAGEMENT -->
+    <section>
+      <h2>🏠 Manage Rooms</h2>
+      <form id="roomForm">
+        <input type="text" id="roomName" placeholder="Room Number" required>
+        <input type="number" id="capacity" placeholder="Capacity" required>
+        <button type="submit">Add Room</button>
+      </form>
+      <div class="list" id="roomList"></div>
+    </section>
+
+    <!-- DUTY MANAGEMENT -->
+    <section>
+      <h2>👨‍🏫 Assign Invigilation Duty</h2>
+      <form id="dutyForm">
+        <input type="text" id="name" placeholder="Invigilator Name" required>
+        <input type="date" id="date" required>
+        <select id="session" required>
+          <option value="">Select Session</option>
+          <option value="FN">Forenoon (FN)</option>
+          <option value="AN">Afternoon (AN)</option>
+        </select>
+        <button type="submit">Assign Duty</button>
+      </form>
+      <div class="list" id="dutyList"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Exam Cell | Easwari Engineering College,Ramapuram, Chennai-600089</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+/* ====== GLOBAL STYLE ====== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+/* ====== MAIN SECTION ====== */
+main {
+  width: 90%;
+  margin: 30px auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+section {
+  flex: 1 1 400px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  color: #1e3a8a;
+  text-align: center;
+}
+
+/* ====== FORM SECTION ====== */
+form {
+  margin-top: 10px;
+}
+
+form input,
+form select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 0.95rem;
+}
+
+button:hover {
+  background: #1d4ed8;
+  transform: scale(1.03);
+}
+
+/* ====== DUTY / ROOM LIST ====== */
+.list {
+  margin-top: 15px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.card {
+  background: #f3f4f6;
+  border-left: 6px solid #2563eb;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #e5e7eb;
+}
+
+.card h3 {
+  margin: 0 0 5px;
+  color: #1e3a8a;
+}
+
+.card p {
+  margin: 2px 0;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 8px;
+  font-size: 0.8rem;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* ====== FOOTER ====== */
+footer {
+  text-align: center;
+  background: #1e3a8a;
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* ====== DARK MODE ====== */
+.dark-mode {
+  background: #111827;
+  color: #f9fafb;
+}
+
+.dark-mode section {
+  background: #1f2937;
+  color: #e5e7eb;
+}
+
+.dark-mode .card {
+  background: #374151;
+  border-left-color: #60a5fa;
+}
+
+.dark-mode button {
+  background: #3b82f6;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  section {
+    width: 95%;
+  }
+}
+
+/* ====== THEME BUTTON ====== */
+.toggle-theme {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #111827;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  font-size: 0.9rem;
+  z-index: 999;
+}
